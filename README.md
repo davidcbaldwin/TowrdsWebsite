@@ -1,30 +1,30 @@
-# Towrds 10: Work With Me
+# Towrds 7: Work With Me
 
 Static landing page for GitHub Pages. No build step. Upload everything in this folder to the root of the repo.
 
 ## Files
 - `index.html` : the full page (layout, styles, and the small script at the bottom)
-- `images/` : team photo and logo
-- `privacy.html` : privacy notice linked in the footer
+- `images/` : photo of David and the logo
+- `m-and-a/index.html` : the GovCon M&A page (towrds.com/m-and-a/)
+- `privacy.html` : privacy policy linked in the footer
 - `p/work-with-me/index.html` : forwards the old Substack address (towrds.com/p/work-with-me) to the new page
 - `og-image.png` : preview image when the link is shared on LinkedIn, email, Slack
 - favicons, `site.webmanifest` : browser tab and home screen icons
 - `robots.txt`, `sitemap.xml` : for search engines
 - `.nojekyll` : tells GitHub Pages to serve files as-is
 
-## Updating seats, quarter, or deadline
-Open `index.html`, scroll to the bottom, and edit the block marked "Towrds 10 settings":
+## Updating seats or the quarter
+Open `index.html`, scroll to the bottom, and edit the block marked "Towrds 7 settings":
 
     var TOWRDS = {
-      quarter: "Q1 FY2027",
+      quarter: "Q1 2027",
       seatsTotal: 3,
-      seatsFilled: 0,
-      deadline: [2026, 12, 15]
+      seatsFilled: 1
     };
 
-Change `seatsFilled` the day a seat fills. The top strip, seat panel, and hero line all update from it. The countdown recalculates daily on its own; after the deadline the strip shows the quarter as closed.
+Change `seatsFilled` the day a seat fills. The seat panel, the "spots open" lines and every Claim your spot / Join the waitlist button update from it.
 
-Note: the quarter name also appears in the page text in a few places (top strip, seat panel, hero line, video section, final call to action). When the quarter changes, search `index.html` for "Q1 FY2027" and "December 15" and update those too.
+Note: the quarter and the February 15 cutoff also appear in the page text. When the quarter changes, search `index.html` for "Q1 2027", "Q2 waitlist" and "Feb" and update those too.
 
 ## Deploy
 1. Create a repo and upload these files to the root of the `main` branch.

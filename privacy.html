@@ -2,44 +2,111 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Privacy | Towrds</title>
+<meta name="description" content="How the Towrds website handles your information.">
+<link rel="canonical" href="https://www.towrds.com/privacy.html">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#1B1B1B">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Poppins:wght@600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap">
 <style>
-body{margin:0;background:#1B1B1B;color:#EEF0EC;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:18px;line-height:1.6}
-main{max-width:720px;margin:0 auto;padding:64px 24px}
-h1{font-size:40px;line-height:1.1;margin:0 0 8px}
-h2{font-size:20px;margin:36px 0 8px}
-p,li{color:#C9CCC7}
-a{color:#EF7B77}
-a:focus-visible{outline:3px solid #EEF0EC;outline-offset:3px}
-.muted{color:#8E928D;font-size:15px}
+body{margin:0;background:#1B1B1B}
+*{box-sizing:border-box}
+.sr-only{position:absolute !important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:100;background:#EEF0EC;color:#141414 !important;padding:12px 18px;font-weight:700;border-radius:2px}
+.skip-link:focus{top:12px}
+a:focus-visible,button:focus-visible{outline:3px solid #EEF0EC;outline-offset:3px;box-shadow:0 0 0 6px #141414;border-radius:2px}
+a{color:#E35B57;text-decoration:none}a:hover{color:#F07A76}
+.btn-primary{transition:background .2s ease,color .2s ease}
+.btn-primary:hover{background:#F06E6A !important;color:#141414 !important}
+.foot-link:hover,.back-link:hover{color:#EEF0EC !important}
+.back-link svg{transition:transform .2s ease}.back-link:hover svg{transform:translateX(-4px)}
+@media (max-width: 760px){.nav-label{display:none !important}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.05s}.d2{animation-delay:.15s}
+@media (prefers-reduced-motion: reduce){.rise{animation:none !important}.back-link svg{transition:none !important}}
+</style>
+<style>
+[hidden]{display:none !important}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<main>
-<p><a href="./">&larr; Back to Towrds</a></p>
-<h1>Privacy</h1>
-<p class="muted">Last updated October 2026</p>
+<div style="min-height: 100vh; background: #1B1B1B; color: #EEF0EC; font-family: 'Roboto', 'Helvetica Neue', Helvetica, sans-serif; font-size: 18px; line-height: 1.6; display: flex; flex-direction: column">
 
-<h2>What this site collects</h2>
-<p>This site does not use cookies, analytics, or advertising trackers, and it does not collect your personal information directly.</p>
+<a class="skip-link" href="#main">Skip to main content</a>
 
-<h2>Services this page connects to</h2>
-<p>To work, this page loads content from a few outside services. When it does, those services may receive standard technical details such as your IP address and browser type:</p>
-<ul>
-<li><strong>Google Fonts</strong> provides the typefaces.</li>
-<li><strong>Zoom</strong> hosts the video, the Towrds 10 application, and the meeting scheduler. Anything you submit in the application or scheduler goes to Zoom and to Towrds, and is covered by Zoom's privacy policy.</li>
-<li><strong>LinkedIn</strong> hosts the Towrds newsletter and David's profile.</li>
+<header style="position: sticky; top: 0; z-index: 50; background: #1B1B1B; border-bottom: 1px solid #2E2E2E">
+<div style="max-width: 1240px; margin: 0 auto; padding: 18px clamp(20px, 5vw, 64px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="https://www.towrds.com/" aria-label="Towrds home" style="display: inline-flex; align-items: center; min-height: 44px"><img src="images/towrds-logo.svg" alt="Towrds" width="114" height="28" style="display: block; width: 114px; height: 28px"></a>
+<nav aria-label="Privacy" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-family: 'Poppins', 'Helvetica Neue', sans-serif; font-weight: 600; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase">
+<span class="nav-label" style="color: #A9ADA8">Privacy Policy</span>
+<a class="btn-primary" href="https://bookings.cloud.microsoft/book/G8d2aceada1764552b8b6edc977616492@towrds.com/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; background: #E35B57; color: #141414; border-radius: 2px">Book a Call<span class="sr-only"> (opens in a new tab)</span></a>
+</nav>
+</div>
+</header>
+
+<main id="main" style="flex: 1 1 auto">
+<section aria-labelledby="privacy-h" style="padding: clamp(64px, 8vw, 120px) clamp(20px, 5vw, 64px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 16px">
+<a class="back-link rise d1" href="https://www.towrds.com/" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-family: 'Poppins', 'Helvetica Neue', sans-serif; font-weight: 600; font-size: 15px; color: #A9ADA8"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"></path><path d="M11 6l-6 6 6 6"></path></svg>Back to Towrds</a>
+<h1 id="privacy-h" class="rise d1" style="margin: 0; font-family: 'Anton', Impact, sans-serif; font-weight: 400; font-size: clamp(56px, 7vw, 104px); line-height: 0.95; text-transform: uppercase">Privacy <span style="color: #E35B57">Policy</span></h1>
+<p class="rise d2" style="margin: 0; font-family: 'Poppins', 'Helvetica Neue', sans-serif; font-weight: 600; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #A9ADA8">Last updated December 2026</p>
+</div>
+<div class="rise d2" style="flex: 999 1 560px; min-width: 0; max-width: 760px; border-top: 1px solid #333333">
+<div style="border-bottom: 1px solid #333333; padding: 32px 0; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-family: 'Poppins', 'Helvetica Neue', sans-serif; font-weight: 600; font-size: clamp(20px, 1.8vw, 24px); line-height: 1.35; color: #EEF0EC">What this site collects</h2>
+<p style="margin: 0; color: #C9CCC7">This site does not use cookies, analytics, or advertising trackers, and it does not collect your personal information directly.</p>
+</div>
+<div style="border-bottom: 1px solid #333333; padding: 32px 0; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-family: 'Poppins', 'Helvetica Neue', sans-serif; font-weight: 600; font-size: clamp(20px, 1.8vw, 24px); line-height: 1.35; color: #EEF0EC">Services this page connects to</h2>
+<p style="margin: 0; color: #C9CCC7">To work, this page loads content from a few outside services. When it does, those services may receive standard technical details such as your IP address and browser type:</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
+<li style="position: relative; padding-left: 24px; color: #C9CCC7"><span aria-hidden="true" style="position: absolute; left: 0; top: 0.62em; width: 8px; height: 8px; background: #E35B57"></span><strong style="font-weight: 700; color: #EEF0EC">Google Fonts</strong> provides the typefaces.</li>
+<li style="position: relative; padding-left: 24px; color: #C9CCC7"><span aria-hidden="true" style="position: absolute; left: 0; top: 0.62em; width: 8px; height: 8px; background: #E35B57"></span><strong style="font-weight: 700; color: #EEF0EC">Microsoft 365</strong> runs our call scheduler (Microsoft Bookings) and our calls (Microsoft Teams) as part of our Microsoft 365 Business subscription. Anything you submit when booking a call goes to Microsoft and to Towrds, and is covered by Microsoft's privacy statement.</li>
+<li style="position: relative; padding-left: 24px; color: #C9CCC7"><span aria-hidden="true" style="position: absolute; left: 0; top: 0.62em; width: 8px; height: 8px; background: #E35B57"></span><strong style="font-weight: 700; color: #EEF0EC">LinkedIn</strong> hosts the Towrds newsletter and David's profile.</li>
 </ul>
-
-<h2>How Towrds uses what you send us</h2>
-<p>Information you share in the application or when booking a call is used only to evaluate fit and respond to you. Towrds does not sell or share it.</p>
-
-<h2>Questions</h2>
-<p>Reach out through the application or by messaging David on <a href="https://www.linkedin.com/in/davidcbaldwin/" target="_blank" rel="noopener">LinkedIn</a>.</p>
+</div>
+<div style="border-bottom: 1px solid #333333; padding: 32px 0; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-family: 'Poppins', 'Helvetica Neue', sans-serif; font-weight: 600; font-size: clamp(20px, 1.8vw, 24px); line-height: 1.35; color: #EEF0EC">How Towrds uses what you send us</h2>
+<p style="margin: 0; color: #C9CCC7">Information you share in the application or when booking a call is used only to evaluate fit and respond to you. Towrds does not sell or share it.</p>
+</div>
+<div style="border-bottom: 1px solid #333333; padding: 32px 0; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-family: 'Poppins', 'Helvetica Neue', sans-serif; font-weight: 600; font-size: clamp(20px, 1.8vw, 24px); line-height: 1.35; color: #EEF0EC">Questions</h2>
+<p style="margin: 0; color: #C9CCC7">Reach out through the application or by messaging David on <a href="https://www.linkedin.com/in/davidcbaldwin/" target="_blank" rel="noopener" style="color: #EF7B77; text-decoration: underline; text-underline-offset: 3px">LinkedIn</a><span class="sr-only"> (opens in a new tab)</span>.</p>
+</div>
+</div>
+</div>
+</section>
 </main>
+
+<footer style="background: #111111; padding: 40px clamp(20px, 5vw, 64px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<a href="https://www.towrds.com/" aria-label="Towrds home" style="display: block"><img src="images/towrds-logo.svg" alt="Towrds" width="98" height="24" style="display: block; width: 98px; height: 24px"></a>
+<span style="font-size: 14px; color: #8E928D">Fractional Chief Strategy Officer for GovCon</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; font-size: 14px">
+<a href="https://www.linkedin.com/in/davidcbaldwin/" target="_blank" rel="noopener" aria-label="David Baldwin on LinkedIn (opens in a new tab)" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; color: #A9ADA8"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"></path></svg></a>
+<a class="foot-link" href="https://www.towrds.com/" style="display: inline-flex; align-items: center; min-height: 44px; color: #A9ADA8">Towrds 7</a>
+<a class="foot-link" href="https://www.towrds.com/m-and-a/" style="display: inline-flex; align-items: center; min-height: 44px; color: #A9ADA8">M&amp;A</a>
+<a class="foot-link" href="https://www.towrds.com/privacy.html" aria-current="page" style="display: inline-flex; align-items: center; min-height: 44px; color: #A9ADA8">Privacy Policy</a>
+<span style="color: #8E928D">&#169; 2026 Towrds</span>
+</div>
+</div>
+</footer>
+
+</div>
+
 </body>
 </html>
